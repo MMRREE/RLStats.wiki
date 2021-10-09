@@ -1,1 +1,1 @@
-<img src="images/Banner.png" alt="Rocket League Banner" title="RLBanner" height="300" />
+<img src="images/Banner.png" alt="Rocket League Banner" title="RLBanner" width="900" height="300" />
